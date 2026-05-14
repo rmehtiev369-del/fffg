@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Document</title>
+</head>
+<body>
+<header class="page-header">
+    <h1>Дневник настроения-Хаос и порядок</h1>
+    <div class="header-controls">
+        <button id="themeToggl" class="btn-black">Темный тема🌑</button>
+        <div class="authButtons"></div>
+        <button  id="loginBtn" class="btn-outline">Войти</button>
+        <button id="registBtn"  class="btn-outline">Зарегистрироватся</button>
+        </div>
+        <div  id="userInfo"  class="hidden">
+        <span class="loggetUserEmail"></span>
+        <button  class="btn-outline"  id="loginBtn">Выйти</button>
+        </div>
+    </div>
+</header>  
+<main class="hidden"  id="mainConten">
+<section class="add-section">
+<h2>Новая запись</h2> 
+<form class="entryForm">
+    <label>Оценка настроения</label>
+    <div class="mood-group">
+        <button class="data-mood1">😊</button>
+        <button class="data-mood2">😭</button>
+        <button class="data-mood3">😴</button>
+        <button class="data-mood4">🤩</button>
+        <button class="data-mood5">😓</button>
+    </div>
+    <label for="note"> до 200 символов</label>
+    <textarea id="note"  maxlength="200"  placeholder="Открой не свою душу я единственный кто может тебя понять" ></textarea>
+
+    <div class="date field">
+        <label for="entryDate"> 
+            <input type="date" name="" id="entryDate">
+        </label>
+    </div>
+    <button type="button" id="addEntryBtn" class="btn-primary">Сохранить запись</button>
+</form> 
+</section>
+
+
+<section class="static-section">
+    <h2>Статистика</h2>
+    <div class="stats-grid">
+        <article class="stat-card" >
+            <h3>Максимум</h3>
+            <p class="stat-value"  id="maxMood">0</p>
+            </article>
+
+            <article class="stat-card" >
+                <h3>Минимум</h3>
+                <p class="stat-value" id="minMood" >0</p>
+            </article>
+            <article class="stat-card" >
+                <h3> Колебания за 7 дней</h3>
+                <p  class="stat-value" id="colebania" >0</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Самый лучший день</h3>
+                <p class="stat-value" id="bestDay" >?</p>
+            </article>
+
+            <article class="stat-card">
+                <h3>Самый худший день</h3>
+                <p class="stat-value" id="worsDay" >?</p>
+            </article>
+
+            <article class="stat-card">
+                    <h3>Самый активный день</h3>
+                    <p class="stat-value" id="mostActiveDay">?</p>
+                </article>
+
+                <article class="stat-card">
+                    <h3>Итоговое состояние</h3>
+                    <p class="stat-value" id="emotionalSummary">?</p>
+                </article>
+<div class="button-group">
+    <button class="statsBtn" id="btn-secondary" >Обновить статистику⏳</button>
+</div>
+    </div>
+</div>
+</section>
+</main>
+
+<footer class="page-footer">
+    <h3>Дневник настроения Хаос и порядок</h3>
+    <p> наш адрес Финляндский пер., 1</p>
+    <a href="https://yandex.ru/profile/116157949931?lang=ru">Мы на карте </a>
+</footer>
+
+</body>
+</html>
